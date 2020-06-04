@@ -1,0 +1,1 @@
+다른 메모장 프로그램 소스 https://hunit.tistory.com/243
